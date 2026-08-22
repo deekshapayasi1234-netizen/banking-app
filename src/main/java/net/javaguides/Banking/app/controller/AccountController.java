@@ -20,7 +20,7 @@ public class AccountController {
 
     //add account REST API
     @PostMapping
-    public ResponseEntity<AccountDto> gaddAccount(@RequestBody AccountDto accountDto) {
+    public ResponseEntity<AccountDto> addAccount(@RequestBody AccountDto accountDto) {
         return new ResponseEntity<>(accountService.createAccount(accountDto), HttpStatus.CREATED);
 
     }
